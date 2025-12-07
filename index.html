@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio de Teo Ortiz - Desarrollador web especializado en crear experiencias digitales modernas y funcionales.">
+    <meta name="keywords" content="desarrollador web, portafolio, HTML, CSS, JavaScript, diseño web UX/UI">
+    <meta name="author" content="Teo Ortiz">
+    <meta name="robots" content="index, follow">
+    <title>Teo Ortiz - Desarrollador Web & Diseñador UX/UI</title>
+    <!-- Favicon -->
+    <!-- <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230f0f23' width='100' height='100'/><text x='50' y='50' font-size='50' fill='%2300d4ff' text-anchor='middle' dy='.3em' font-weight='bold' font-family='Arial'>T</text></svg>" type="image/svg+xml"> -->
+    <link rel="shortcut icon" href="icon.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegación Principal -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-text">Teo</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+                <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                <li><a href="#contacto" class="nav-link contact-btn">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Convirtiendo <span class="accent-text">café en código</span> funcional
+                </h1>
+                <p class="hero-subtitle">
+                    Desarrollador web creativo que construye experiencias digitales modernas, optimizadas y visualmente cautivadoras. Porque el código bonito merece un diseño bonito.
+                </p>
+                <div class="hero-cta">
+                    <a href="#proyectos" class="btn btn-primary">¡Mira Mis Proyectos!</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card">
+                    <span class="card-icon">💻</span>
+                </div>
+                <div class="floating-card card-2">
+                    <span class="card-icon">🚀</span>
+                </div>
+                <div class="floating-card card-3">
+                    <span class="card-icon">✨</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Sobre Mí -->
+    <section id="sobre-mi" class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre Mí</h2>
+            
+            <!-- Biografía -->
+            <div class="about-content">
+                <div class="bio-text">
+                    <p class="bio-intro">
+                        Soy Teo, un desarrollador web con una pasión obsesiva por crear experiencias digitales que no solo funcionan, sino que <strong>encanta</strong> usarlas. 
+                    </p>
+                    <p class="bio-main">
+                        Con más de <strong>5 años de experiencia</strong> trabajando en proyectos que van desde startups innovadoras hasta aplicaciones empresariales de alto tráfico, he aprendido que el mejor código es aquel que combina funcionalidad impecable con una interfaz hermosa y una experiencia de usuario intuitiva.
+                    </p>
+                    <p class="bio-closing">
+                        Mi enfoque de trabajo: <strong>Curiosidad infinita, atención obsesiva a los detalles, y un sentido del humor que aligera cualquier sprint intenso.</strong>
+                    </p>
+                </div>
+
+                <!-- Habilidades por Categoría -->
+                <div class="skills-section">
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">💾 Lenguajes de Programación</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">TypeScript</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">⚙️ Frameworks & Librerías</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Vue.js</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Express</span>
+                            <span class="skill-tag">Bootstrap</span>
+                            <span class="skill-tag">Tailwind CSS</span>
+                            <span class="skill-tag">jQuery</span>
+                            <span class="skill-tag">Axios</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">🗄️ Bases de Datos</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">SQLite</span>
+                            <span class="skill-tag">Firebase</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">🛠️ Herramientas & DevOps</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git/GitHub</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Webpack</span>
+                            <span class="skill-tag">npm/yarn</span>
+                            <span class="skill-tag">Linux/Ubuntu</span>
+                            <span class="skill-tag">Agile/Scrum</span>
+                            <span class="skill-tag">Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Proyectos -->
+    <section id="proyectos" class="projects">
+        <div class="container">
+            <h2 class="section-title">Proyectos: Donde la Magia Sucede</h2>
+            
+            <!-- Filtro de Proyectos por Categoría -->
+            <div class="projects-filter">
+                <button class="filter-btn filter-active" data-filter="todos">
+                    <span class="filter-icon">🎯</span> Todos
+                </button>
+                <button class="filter-btn" data-filter="software">
+                    <span class="filter-icon">💻</span> Software
+                </button>
+                <button class="filter-btn" data-filter="electronica">
+                    <span class="filter-icon">🔌</span> Electrónica
+                </button>
+                <button class="filter-btn" data-filter="diseño">
+                    <span class="filter-icon">🎨</span> Diseño
+                </button>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Proyecto 1 -->
+                <article class="project-card" data-category="software">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <span>🌐</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Plataforma de E-Learning Interactiva</h3>
+                        <p class="project-description">
+                            Construí una plataforma educativa completamente responsiva que permite a estudiantes aprender a su propio ritmo con ejercicios prácticos, videos integrados y seguimiento de progreso en tiempo real.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Stripe API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com" class="link-btn" target="_blank">GitHub</a>
+                            <a href="#" class="link-btn link-demo">Demo en Vivo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyecto 2 -->
+                <article class="project-card" data-category="software">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <span>📱</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">App de Gestión de Tareas Colaborativa</h3>
+                        <p class="project-description">
+                            Aplicación web para equipos que permite crear, asignar y rastrear tareas en tiempo real. Diseño intuitivo con notificaciones push y sincronización instantánea entre dispositivos.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">WebSockets</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com" class="link-btn" target="_blank">GitHub</a>
+                            <a href="#" class="link-btn link-demo">Demo en Vivo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyecto 3 -->
+                <article class="project-card" data-category="diseño">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <span>🎨</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Generador de Paletas de Colores IA</h3>
+                        <p class="project-description">
+                            Herramienta inteligente que genera paletas de colores harmónicas basadas en IA. Exporta en múltiples formatos (CSS, JSON, PNG) y permite personalizar según el tipo de proyecto.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">API REST</span>
+                            <span class="tech-tag">HTML5 Canvas</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com" class="link-btn" target="_blank">GitHub</a>
+                            <a href="#" class="link-btn link-demo">Demo en Vivo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyecto 4 -->
+                <article class="project-card" data-category="software">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <span>📊</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Dashboard de Análitica en Tiempo Real</h3>
+                        <p class="project-description">
+                            Sistema de visualización de datos empresariales que procesa millones de eventos por segundo. Gráficos interactivos, reportes automáticos y alertas inteligentes.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">D3.js</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">WebSockets</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com" class="link-btn" target="_blank">GitHub</a>
+                            <a href="#" class="link-btn link-demo">Demo en Vivo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyecto 5 -->
+                <article class="project-card" data-category="electronica">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <span>🤖</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Mano Robotica con AI</h3>
+                        <p class="project-description">
+                            Mano Robotica capaz de recrear movimientos humanos con precisión. Integración de sensores táctiles y control mediante IA para tareas complejas de manipulación.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Arduino</span>
+                            <span class="tech-tag">Impresora 3D</span>
+                            <span class="tech-tag">Apis</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com" class="link-btn" target="_blank">GitHub</a>
+                            <a href="#" class="link-btn link-demo">Demo en Vivo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyecto 6 -->
+                <article class="project-card" data-category="diseño">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);">
+                            <span>🌍</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">App de Viajes con Mapas Interactivos</h3>
+                        <p class="project-description">
+                            Aplicación de descubrimiento de destinos que integra mapas interactivos, reseñas comunitarias, recomendaciones personalizadas y generador de itinerarios inteligentes.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Mapbox API</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com" class="link-btn" target="_blank">GitHub</a>
+                            <a href="#" class="link-btn link-demo">Demo en Vivo</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Hablemos de tu Próximo Gran Proyecto</h2>
+            <p class="contact-subtitle">
+                Ya sea que tengas una idea revolucionaria o necesites llevar tu visión al siguiente nivel, estoy aquí para colaborar.
+            </p>
+            <div class="contact-content">
+                <a href="mailto:teo@starinnsas.com" class="contact-link email">
+                    <span class="contact-icon">✉️</span>
+                    <span class="contact-text">teo@starinnsas.com</span>
+                </a>
+                <a href="https://www.linkedin.com/in/mateoortizm/" class="contact-link linkedin" target="_blank">
+                    <span class="contact-icon">💼</span>
+                    <span class="contact-text">LinkedIn</span>
+                </a>
+                <a href="https://github.com/teoortizm" class="contact-link github" target="_blank">
+                    <span class="contact-icon">🐙</span>
+                    <span class="contact-text">GitHub</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                Desarrollado por <span class="footer-highlight">Teo Ortiz</span> © <span id="year">2025</span>
+            </p>
+            <p class="footer-subtitle">
+                Construido con 💜 desde Ecuador.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
